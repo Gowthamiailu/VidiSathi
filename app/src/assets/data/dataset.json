@@ -1,0 +1,118 @@
+[
+  {
+    "id": "dv-001",
+    "complaint": "My husband has been hitting me and threatening me for months. I fear for my safety and my child's.",
+    "labels": [
+      { "section": "IPC 498A", "act": "Indian Penal Code", "description": "Cruelty by husband or relatives" },
+      { "section": "DV Act 2005", "act": "Protection of Women from Domestic Violence Act", "description": "Domestic violence protection and reliefs" }
+    ],
+    "portals": [
+      { "name": "National Commission for Women", "url": "https://ncw.nic.in/" },
+      { "name": "National Police Portal (State/City)", "url": "https://services.india.gov.in/" }
+    ]
+  },
+  {
+    "id": "sh-002",
+    "complaint": "My manager makes sexual comments and tries to touch me at work despite me saying no.",
+    "labels": [
+      { "section": "POSH 2(n)", "act": "POSH Act 2013", "description": "Sexual harassment definition at workplace" },
+      { "section": "POSH 9", "act": "POSH Act 2013", "description": "Complaint to Internal Committee" },
+      { "section": "IPC 354A", "act": "Indian Penal Code", "description": "Sexual harassment and punishment" }
+    ],
+    "portals": [
+      { "name": "Ministry of Women & Child Development POSH", "url": "https://wcd.nic.in/" },
+      { "name": "NCW Complaint", "url": "https://ncw.nic.in/" }
+    ]
+  },
+  {
+    "id": "cyb-003",
+    "complaint": "Someone posted my private photos online and is blackmailing me for money.",
+    "labels": [
+      { "section": "IPC 354C", "act": "Indian Penal Code", "description": "Voyeurism" },
+      { "section": "IT Act 66E", "act": "Information Technology Act", "description": "Violation of privacy" },
+      { "section": "IT Act 67", "act": "Information Technology Act", "description": "Publishing or transmitting obscene material" }
+    ],
+    "portals": [
+      { "name": "National Cyber Crime Portal", "url": "https://cybercrime.gov.in/" },
+      { "name": "Local Police e-FIR (where available)", "url": "https://services.india.gov.in/" }
+    ]
+  },
+  {
+    "id": "dow-004",
+    "complaint": "My in-laws keep demanding more dowry and threaten to send me back if we don't pay.",
+    "labels": [
+      { "section": "Dowry Prohibition Act 3/4", "act": "Dowry Prohibition Act", "description": "Penalty for giving/taking/demanding dowry" },
+      { "section": "IPC 498A", "act": "Indian Penal Code", "description": "Cruelty for dowry" }
+    ],
+    "portals": [
+      { "name": "NCW Complaint", "url": "https://ncw.nic.in/" },
+      { "name": "State Women Commission (as applicable)", "url": "https://services.india.gov.in/" }
+    ]
+  },
+  {
+    "id": "stk-005",
+    "complaint": "A man follows me every day from college to my home and sends me messages despite blocking him.",
+    "labels": [
+      { "section": "IPC 354D", "act": "Indian Penal Code", "description": "Stalking" }
+    ],
+    "portals": [
+      { "name": "Police (Dial 112/100)", "url": "https://services.india.gov.in/" },
+      { "name": "NCW Complaint", "url": "https://ncw.nic.in/" }
+    ]
+  },
+  {
+    "id": "rape-006",
+    "complaint": "I was sexually assaulted by a known person after a party. I need immediate help and medical support.",
+    "labels": [
+      { "section": "IPC 376", "act": "Indian Penal Code", "description": "Punishment for rape" },
+      { "section": "CrPC 164A", "act": "Criminal Procedure Code", "description": "Medical examination of the victim" }
+    ],
+    "portals": [
+      { "name": "Police (Emergency)", "url": "tel:112" },
+      { "name": "One Stop Centre (OSC)", "url": "https://wcd.nic.in/schemes/one-stop-centre-scheme-osc" }
+    ]
+  },
+  {
+    "id": "prop-007",
+    "complaint": "My brothers are denying my share in ancestral property saying daughters don't inherit.",
+    "labels": [
+      { "section": "HSA 6", "act": "Hindu Succession (Amendment) Act 2005", "description": "Daughters as coparceners with equal rights" }
+    ],
+    "portals": [
+      { "name": "District Legal Services Authority", "url": "https://nalsa.gov.in/" }
+    ]
+  },
+  {
+    "id": "maint-008",
+    "complaint": "My husband abandoned us and refuses to pay for our child's expenses.",
+    "labels": [
+      { "section": "CrPC 125", "act": "Criminal Procedure Code", "description": "Order for maintenance of wives, children and parents" }
+    ],
+    "portals": [
+      { "name": "District Legal Services Authority", "url": "https://nalsa.gov.in/" }
+    ]
+  },
+  {
+    "id": "acid-009",
+    "complaint": "I received threats of acid attack from a rejected suitor.",
+    "labels": [
+      { "section": "IPC 326A", "act": "Indian Penal Code", "description": "Acid attack" },
+      { "section": "IPC 326B", "act": "Indian Penal Code", "description": "Attempt to throw acid" }
+    ],
+    "portals": [
+      { "name": "Police (Emergency)", "url": "tel:112" },
+      { "name": "NCW Complaint", "url": "https://ncw.nic.in/" }
+    ]
+  },
+  {
+    "id": "child-010",
+    "complaint": "A minor girl in our neighborhood is being sexually abused by a relative.",
+    "labels": [
+      { "section": "POCSO 3/4", "act": "POCSO Act 2012", "description": "Penetrative sexual assault and punishment" }
+    ],
+    "portals": [
+      { "name": "Childline 1098", "url": "tel:1098" },
+      { "name": "Police (Emergency)", "url": "tel:112" }
+    ]
+  }
+]

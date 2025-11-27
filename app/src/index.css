@@ -1,0 +1,85 @@
+@import "tailwindcss";
+
+/* App global resets and pleasant defaults */
+html, body, #root {
+  height: 100%;
+}
+
+/* Soften background and improve typography */
+body {
+  font-family: "Inter", ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+}
+
+@layer base {
+  button,
+  [role="button"] {
+    cursor: pointer;
+  }
+}
+
+/* Shared layout helper */
+@layer utilities {
+  .app-safe {
+    @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
+  }
+}
+
+/* Button system */
+@layer components {
+  .btn {
+    @apply inline-flex items-center justify-center px-5 py-3 rounded-lg font-semibold text-white tracking-wide transition-all duration-200 shadow-sm bg-gradient-to-r from-[#7a1e52] via-[#c72f78] to-[#ff699f] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-[#f8c0d7];
+  }
+
+  .btn:hover {
+    @apply shadow-lg;
+    filter: brightness(0.96);
+  }
+
+  .btn:active {
+    @apply shadow-md;
+    filter: brightness(0.92);
+  }
+
+  .btn-sm {
+    @apply px-4 py-2 text-sm;
+  }
+
+  .btn-lg {
+    @apply px-6 py-3.5 text-base;
+  }
+
+  .btn-block {
+    @apply w-full;
+  }
+
+  .btn-light {
+    @apply inline-flex items-center justify-center px-4 py-2 rounded-lg font-medium text-[#7a1e52] bg-white shadow-sm transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-[#f8c0d7];
+  }
+
+  .btn-light:hover {
+    @apply shadow-md;
+    filter: brightness(0.97);
+  }
+
+  .btn-light:active {
+    @apply shadow;
+    filter: brightness(0.92);
+  }
+
+  .btn:disabled,
+  .btn[aria-disabled="true"],
+  .btn-light:disabled,
+  .btn-light[aria-disabled="true"] {
+    @apply bg-gray-300 text-gray-500 cursor-not-allowed shadow-none;
+    background-image: none;
+    filter: none;
+  }
+
+  .btn:disabled:hover,
+  .btn[aria-disabled="true"]:hover,
+  .btn-light:disabled:hover,
+  .btn-light[aria-disabled="true"]:hover {
+    filter: none;
+    @apply shadow-none;
+  }
+}

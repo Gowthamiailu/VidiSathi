@@ -1,0 +1,6 @@
+/* Reset legacy demo styles so pages can control their own layout */
+#root {
+  margin: 0;
+  padding: 0;
+  text-align: initial;
+}

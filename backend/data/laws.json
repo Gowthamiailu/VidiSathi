@@ -1,0 +1,492 @@
+[
+  {
+    "act": "Indian Penal Code",
+    "section": "IPC 354",
+    "title": "Assault or criminal force to woman",
+    "description": "Use of criminal force against a woman with intent to outrage her modesty.",
+    "penalties": "Imprisonment up to 5 years and fine.",
+    "procedure": "File FIR at nearest police station or dial 112. Preserve evidence (messages, CCTV).",
+    "keywords": ["unwanted touch", "assault", "outrage modesty", "groping"],
+    "sources": ["https://www.indiacode.nic.in/"]
+  },
+  {
+    "act": "Indian Penal Code",
+    "section": "IPC 354A",
+    "title": "Sexual Harassment",
+    "description": "Unwelcome physical contact, demand/requests for sexual favors, showing pornography, sexually colored remarks.",
+    "penalties": "Up to 3 years imprisonment, fine, or both (depending on clause).",
+    "procedure": "If at workplace, also use POSH IC complaint within 3 months. Otherwise, file FIR.",
+    "keywords": ["sexual harassment", "lewd comments", "pornography", "unwelcome contact"],
+    "sources": ["https://www.indiacode.nic.in/"]
+  },
+  {
+    "act": "Indian Penal Code",
+    "section": "IPC 354B",
+    "title": "Assault or use of criminal force to woman with intent to disrobe",
+    "description": "Use of force intending to disrobe a woman.",
+    "penalties": "3 to 7 years imprisonment and fine.",
+    "procedure": "File FIR immediately; seek witness statements and nearby CCTV.",
+    "keywords": ["disrobe", "tear clothes", "strip"],
+    "sources": ["https://www.indiacode.nic.in/"]
+  },
+  {
+    "act": "Indian Penal Code",
+    "section": "IPC 354C",
+    "title": "Voyeurism",
+    "description": "Watching or capturing images of a woman engaging in a private act without consent.",
+    "penalties": "First offence: 1–3 years; subsequent: 3–7 years plus fine.",
+    "procedure": "File FIR; preserve photos/videos/links. Use Cyber Crime Portal for online cases.",
+    "keywords": ["voyeurism", "secret recording", "bathroom filming"],
+    "sources": ["https://cybercrime.gov.in/"]
+  },
+  {
+    "act": "Indian Penal Code",
+    "section": "IPC 354D",
+    "title": "Stalking",
+    "description": "Following a woman or contacting her repeatedly to foster personal interaction despite clear indication of disinterest.",
+    "penalties": "First offence: up to 3 years; subsequent: up to 5 years, plus fine.",
+    "procedure": "Keep chat/call logs; file FIR; consider restraining orders.",
+    "keywords": ["stalking", "following", "repeated messages", "cyberstalking"],
+    "sources": ["https://www.indiacode.nic.in/"]
+  },
+  {
+    "act": "Indian Penal Code",
+    "section": "IPC 375/376",
+    "title": "Rape and Punishment",
+    "description": "Non-consensual sexual intercourse; detailed definition under IPC 375; punishment under 376.",
+    "penalties": "7 years to life imprisonment (higher for aggravated forms).",
+    "procedure": "Immediate medical help (CrPC 164A), then FIR. You can request a woman officer and support person.",
+    "keywords": ["rape", "sexual assault", "forced sex"],
+    "sources": ["https://www.indiacode.nic.in/"]
+  },
+  {
+    "act": "Indian Penal Code",
+    "section": "IPC 376(2)",
+    "title": "Aggravated rape (custodial/authority)",
+    "description": "Rape by persons in authority or in specific aggravated circumstances.",
+    "penalties": "Rigorous imprisonment not less than 10 years, may extend to life.",
+    "procedure": "File FIR; victim-friendly procedures apply; seek medical exam under CrPC 164A.",
+    "keywords": ["custodial rape", "police rape", "authority"],
+    "sources": ["https://www.indiacode.nic.in/"]
+  },
+  {
+    "act": "Indian Penal Code",
+    "section": "IPC 498A",
+    "title": "Cruelty by husband or relatives",
+    "description": "Any willful conduct likely to drive a woman to suicide or cause grave injury, including dowry-related cruelty.",
+    "penalties": "Up to 3 years and fine.",
+    "procedure": "File FIR; consider Domestic Violence Act for civil protection orders.",
+    "keywords": ["domestic violence", "cruelty", "dowry harassment"],
+    "sources": ["https://www.indiacode.nic.in/"]
+  },
+  {
+    "act": "Indian Penal Code",
+    "section": "IPC 509",
+    "title": "Word, gesture or act intended to insult the modesty of a woman",
+    "description": "Uttering any word, making any sound or gesture intending to insult modesty.",
+    "penalties": "Simple imprisonment up to 3 years and fine.",
+    "procedure": "Collect evidence (audio/video/text); file FIR.",
+    "keywords": ["insult", "obscene remarks", "eve teasing"],
+    "sources": ["https://www.indiacode.nic.in/"]
+  },
+  {
+    "act": "Indian Penal Code",
+    "section": "IPC 506",
+    "title": "Criminal intimidation",
+    "description": "Threatening a person with injury to person, reputation or property.",
+    "penalties": "Up to 2 years; up to 7 years for severe threats.",
+    "procedure": "File FIR; keep recordings/screenshots of threats.",
+    "keywords": ["threat", "intimidation", "blackmail threat"],
+    "sources": ["https://www.indiacode.nic.in/"]
+  },
+  {
+    "act": "Indian Penal Code",
+    "section": "IPC 504",
+    "title": "Intentional insult with intent to provoke breach of the peace",
+    "description": "Intentional insult likely to provoke breach of peace.",
+    "penalties": "Up to 2 years or fine or both.",
+    "procedure": "File FIR; provide context and witnesses if any.",
+    "keywords": ["insult", "provocation", "abuse"],
+    "sources": ["https://www.indiacode.nic.in/"]
+  },
+  {
+    "act": "Indian Penal Code",
+    "section": "IPC 341",
+    "title": "Wrongful restraint",
+    "description": "Obstructing any person so as to prevent them from proceeding in any direction.",
+    "penalties": "Simple imprisonment up to 1 month or fine or both.",
+    "procedure": "File FIR; note exact time/place and witnesses.",
+    "keywords": ["restrain", "blocked my way", "stopped path"],
+    "sources": ["https://www.indiacode.nic.in/"]
+  },
+  {
+    "act": "Indian Penal Code",
+    "section": "IPC 342",
+    "title": "Wrongful confinement",
+    "description": "Wrongfully confining any person.",
+    "penalties": "Up to 1 year or fine or both (higher for aggravated forms).",
+    "procedure": "File FIR; record duration/location of confinement.",
+    "keywords": ["locked in", "confined", "detained at home"],
+    "sources": ["https://www.indiacode.nic.in/"]
+  },
+  {
+    "act": "Indian Penal Code",
+    "section": "IPC 323",
+    "title": "Voluntarily causing hurt",
+    "description": "Causing bodily pain, disease or infirmity to any person.",
+    "penalties": "Up to 1 year or fine or both.",
+    "procedure": "Obtain MLC/medical report; file FIR.",
+    "keywords": ["beating", "hit", "hurt", "assault injuries"],
+    "sources": ["https://www.indiacode.nic.in/"]
+  },
+  {
+    "act": "Indian Penal Code",
+    "section": "IPC 326A",
+    "title": "Acid attack",
+    "description": "Causing permanent or partial damage or deformity by acid.",
+    "penalties": "Not less than 10 years, may extend to life, plus fine.",
+    "procedure": "Immediate medical care; preserve containers; file FIR; seek compensation.",
+    "keywords": ["acid attack", "threat of acid", "burns"],
+    "sources": ["https://www.indiacode.nic.in/"]
+  },
+  {
+    "act": "Indian Penal Code",
+    "section": "IPC 326B",
+    "title": "Attempt to throw acid",
+    "description": "Attempt to throw acid with intent to cause harm.",
+    "penalties": "5 to 7 years and fine.",
+    "procedure": "File FIR; preserve evidence and witness accounts.",
+    "keywords": ["acid threat", "attempted acid"],
+    "sources": ["https://www.indiacode.nic.in/"]
+  },
+  {
+    "act": "Information Technology Act",
+    "section": "IT Act 66E",
+    "title": "Violation of privacy",
+    "description": "Capturing, publishing or transmitting images of a private area without consent.",
+    "penalties": "Imprisonment up to 3 years or fine up to 2 lakh rupees, or both.",
+    "procedure": "Report on Cyber Crime Portal; file FIR. Preserve links and device evidence.",
+    "keywords": ["privacy", "private images", "leaked photos"],
+    "sources": ["https://cybercrime.gov.in/"]
+  },
+  {
+    "act": "Information Technology Act",
+    "section": "IT Act 66C",
+    "title": "Identity theft",
+    "description": "Fraudulent use of another person’s electronic signature, password or unique ID.",
+    "penalties": "Up to 3 years imprisonment and/or fine up to 1 lakh rupees.",
+    "procedure": "File complaint on Cyber Crime Portal and FIR; collect account logs.",
+    "keywords": ["identity theft", "account hacked", "impersonation"],
+    "sources": ["https://cybercrime.gov.in/"]
+  },
+  {
+    "act": "Information Technology Act",
+    "section": "IT Act 66D",
+    "title": "Cheating by personation using computer resources",
+    "description": "Cheating by personation through electronic means.",
+    "penalties": "Up to 3 years imprisonment and fine.",
+    "procedure": "File complaint on Cyber Crime Portal and FIR; preserve chats/emails.",
+    "keywords": ["online cheating", "impersonation scam", "dating scam"],
+    "sources": ["https://cybercrime.gov.in/"]
+  },
+  {
+    "act": "Information Technology Act",
+    "section": "IT Act 67",
+    "title": "Publishing or transmitting obscene material",
+    "description": "Publishing or transmitting obscene material in electronic form.",
+    "penalties": "Up to 3 years and fine (higher for repeat offences).",
+    "procedure": "Report to Cyber Crime Portal; request takedown.",
+    "keywords": ["obscene", "pornographic share", "circulating nudes"],
+    "sources": ["https://cybercrime.gov.in/"]
+  },
+  {
+    "act": "Information Technology Act",
+    "section": "IT Act 67A",
+    "title": "Publishing or transmitting sexually explicit material",
+    "description": "Sexually explicit material in electronic form.",
+    "penalties": "Up to 5 years and fine (higher for repeat offences).",
+    "procedure": "Cyber Crime Portal complaint; platform takedown request; FIR.",
+    "keywords": ["explicit video", "revenge porn", "sex video share"],
+    "sources": ["https://cybercrime.gov.in/"]
+  },
+  {
+    "act": "Information Technology Act",
+    "section": "IT Act 67B",
+    "title": "Child sexual abuse material (CSAM)",
+    "description": "Material depicting children in sexually explicit acts.",
+    "penalties": "Up to 5 years and fine (higher for repeat offences).",
+    "procedure": "Report urgently on Cyber Crime Portal; preserve links; FIR.",
+    "keywords": ["csam", "child porn", "minor explicit"],
+    "sources": ["https://cybercrime.gov.in/"]
+  },
+  {
+    "act": "Dowry Prohibition Act",
+    "section": "DPA 2",
+    "title": "Definition of dowry",
+    "description": "Defines dowry in relation to marriage.",
+    "penalties": "—",
+    "procedure": "Used for interpreting offences under the Act.",
+    "keywords": ["dowry definition", "dowry meaning"],
+    "sources": ["https://www.indiacode.nic.in/"]
+  },
+  {
+    "act": "Dowry Prohibition Act",
+    "section": "DPA 3/4",
+    "title": "Penalty for giving/taking/demanding dowry",
+    "description": "Prohibits giving, taking, or demanding dowry.",
+    "penalties": "Imprisonment and fine as per sections 3 and 4.",
+    "procedure": "Complain to police; keep proof of demands; seek protection under IPC 498A if cruelty exists.",
+    "keywords": ["dowry demand", "dowry harassment", "dowry"],
+    "sources": ["https://www.indiacode.nic.in/"]
+  },
+  {
+    "act": "Dowry Prohibition Act",
+    "section": "DPA 6",
+    "title": "Dowry to be for the benefit of the wife",
+    "description": "Dowry received shall be transferred to the woman within prescribed time.",
+    "penalties": "As per Act for non-compliance.",
+    "procedure": "Seek recovery/complaint for stridhan/dowry articles.",
+    "keywords": ["stridhan", "dowry articles", "recover jewelry"],
+    "sources": ["https://www.indiacode.nic.in/"]
+  },
+  {
+    "act": "POSH Act 2013",
+    "section": "POSH 2(n)",
+    "title": "Definition of Sexual Harassment",
+    "description": "Defines sexual harassment at workplace including physical, verbal, non-verbal conduct.",
+    "penalties": "As per service rules and inquiry outcomes; can escalate to IPC offences.",
+    "procedure": "Complain to Internal Committee (IC) within 3 months (extendable). Employer must constitute IC.",
+    "keywords": ["workplace harassment", "IC complaint", "POSH"],
+    "sources": ["https://wcd.nic.in/"]
+  },
+  {
+    "act": "POSH Act 2013",
+    "section": "POSH 4",
+    "title": "Internal Committee (IC)",
+    "description": "Constitution of Internal Committee at workplaces.",
+    "penalties": "Employer non-compliance can attract penalties under the Act.",
+    "procedure": "Check employer IC constitution; escalate if absent.",
+    "keywords": ["internal committee", "workplace ic", "posh ic"],
+    "sources": ["https://wcd.nic.in/"]
+  },
+  {
+    "act": "POSH Act 2013",
+    "section": "POSH 9",
+    "title": "Complaint by aggrieved woman",
+    "description": "Procedure and timeline (3 months) for filing complaint to IC/LCC.",
+    "penalties": "—",
+    "procedure": "Submit written complaint with dates, details, and evidence to IC.",
+    "keywords": ["posh complaint", "3 months", "internal committee complaint"],
+    "sources": ["https://wcd.nic.in/"]
+  },
+  {
+    "act": "POSH Act 2013",
+    "section": "POSH 11",
+    "title": "Inquiry into complaint",
+    "description": "IC/LCC inquiry process for POSH complaints.",
+    "penalties": "—",
+    "procedure": "Participate in inquiry; interim relief may be sought.",
+    "keywords": ["posh inquiry", "ic inquiry", "workplace case"],
+    "sources": ["https://wcd.nic.in/"]
+  },
+  {
+    "act": "POSH Act 2013",
+    "section": "POSH 12",
+    "title": "Interim reliefs",
+    "description": "Transfer, leave, or other interim measures during inquiry.",
+    "penalties": "—",
+    "procedure": "Request interim measures from IC.",
+    "keywords": ["posh interim relief", "transfer", "work from home"],
+    "sources": ["https://wcd.nic.in/"]
+  },
+  {
+    "act": "POSH Act 2013",
+    "section": "POSH 13",
+    "title": "Inquiry report and action",
+    "description": "Findings and actions post inquiry.",
+    "penalties": "As per service rules; may escalate to IPC cases.",
+    "procedure": "Obtain copy; pursue appeal if needed.",
+    "keywords": ["posh report", "ic action", "appeal"],
+    "sources": ["https://wcd.nic.in/"]
+  },
+  {
+    "act": "Protection of Women from Domestic Violence Act 2005",
+    "section": "DV Act 3",
+    "title": "Definition of domestic violence",
+    "description": "Physical, sexual, verbal, emotional, or economic abuse.",
+    "penalties": "—",
+    "procedure": "Approach Protection Officer/Police/Service Provider; file application before Magistrate.",
+    "keywords": ["domestic violence definition", "abuse at home", "dv meaning"],
+    "sources": ["https://www.indiacode.nic.in/"]
+  },
+  {
+    "act": "Protection of Women from Domestic Violence Act 2005",
+    "section": "DV Act 18",
+    "title": "Protection orders",
+    "description": "Orders prohibiting violence or contact by respondent.",
+    "penalties": "Breach punishable under DV Act/IPC.",
+    "procedure": "Apply before Magistrate via PO/advocate; include facts and evidence.",
+    "keywords": ["protection order", "restraining order", "no-contact"],
+    "sources": ["https://www.indiacode.nic.in/"]
+  },
+  {
+    "act": "Protection of Women from Domestic Violence Act 2005",
+    "section": "DV Act 19",
+    "title": "Residence orders",
+    "description": "Right to reside and protection of shared household.",
+    "penalties": "Breach actionable.",
+    "procedure": "Seek residence order; alternative accommodation if needed.",
+    "keywords": ["residence order", "shared household", "eviction from home"],
+    "sources": ["https://www.indiacode.nic.in/"]
+  },
+  {
+    "act": "Protection of Women from Domestic Violence Act 2005",
+    "section": "DV Act 20",
+    "title": "Monetary reliefs",
+    "description": "Financial relief for expenses/losses due to violence.",
+    "penalties": "—",
+    "procedure": "Provide expense proof; court may order monthly sums.",
+    "keywords": ["monetary relief", "expenses", "compensation dv"],
+    "sources": ["https://www.indiacode.nic.in/"]
+  },
+  {
+    "act": "Protection of Women from Domestic Violence Act 2005",
+    "section": "DV Act 21",
+    "title": "Custody orders",
+    "description": "Temporary custody of children to aggrieved woman.",
+    "penalties": "—",
+    "procedure": "Request custody/visitation terms in application.",
+    "keywords": ["child custody dv", "visitation dv", "interim custody"],
+    "sources": ["https://www.indiacode.nic.in/"]
+  },
+  {
+    "act": "Protection of Women from Domestic Violence Act 2005",
+    "section": "DV Act 22",
+    "title": "Compensation orders",
+    "description": "Damages for injuries including mental torture and emotional distress.",
+    "penalties": "—",
+    "procedure": "Seek compensation detailing impact and costs.",
+    "keywords": ["compensation dv", "emotional distress", "damages dv"],
+    "sources": ["https://www.indiacode.nic.in/"]
+  },
+  {
+    "act": "Protection of Women from Domestic Violence Act 2005",
+    "section": "DV Act 31",
+    "title": "Penalty for breach of protection order",
+    "description": "Breach of order is punishable.",
+    "penalties": "Imprisonment and/or fine as per Act.",
+    "procedure": "Report breach to police/court with evidence.",
+    "keywords": ["breach protection order", "violated order", "dv breach"],
+    "sources": ["https://www.indiacode.nic.in/"]
+  },
+  {
+    "act": "POCSO Act 2012",
+    "section": "POCSO 3/4",
+    "title": "Penetrative sexual assault & punishment",
+    "description": "Penetrative sexual assault on a child and corresponding punishment.",
+    "penalties": "Rigorous imprisonment with minimum terms; higher for aggravated.",
+    "procedure": "Mandatory reporting; child-friendly procedures; FIR.",
+    "keywords": ["pocso rape", "minor assault", "penetrative assault"],
+    "sources": ["https://www.indiacode.nic.in/"]
+  },
+  {
+    "act": "POCSO Act 2012",
+    "section": "POCSO 7/8",
+    "title": "Sexual assault & punishment",
+    "description": "Sexual assault (non-penetrative) and punishment.",
+    "penalties": "Imprisonment and fine; higher for aggravated forms.",
+    "procedure": "Mandatory reporting; child-friendly inquiry; FIR.",
+    "keywords": ["pocso sexual assault", "minor molestation", "child abuse"],
+    "sources": ["https://www.indiacode.nic.in/"]
+  },
+  {
+    "act": "POCSO Act 2012",
+    "section": "POCSO 11/12",
+    "title": "Sexual harassment & punishment",
+    "description": "Sexual harassment of a child and punishment.",
+    "penalties": "Imprisonment and/or fine.",
+    "procedure": "Report to police/Childline; preserve evidence.",
+    "keywords": ["pocso harassment", "minor harassment", "child harassment"],
+    "sources": ["https://www.indiacode.nic.in/"]
+  },
+  {
+    "act": "POCSO Act 2012",
+    "section": "POCSO 14/15",
+    "title": "Using child for pornographic purposes",
+    "description": "Pornographic use of a child and punishment.",
+    "penalties": "Severe imprisonment terms and fine.",
+    "procedure": "Report urgently; cyber evidence preservation; FIR.",
+    "keywords": ["child porn", "minor explicit content", "csam pocso"],
+    "sources": ["https://www.indiacode.nic.in/"]
+  },
+  {
+    "act": "POCSO Act 2012",
+    "section": "POCSO 19/21",
+    "title": "Mandatory reporting & punishment for failure",
+    "description": "Duty to report; failure to report punishable.",
+    "penalties": "As per section 21.",
+    "procedure": "Immediately inform police/Childline; keep record of report.",
+    "keywords": ["mandatory reporting", "failure to report", "pocso report"],
+    "sources": ["https://www.indiacode.nic.in/"]
+  },
+  {
+    "act": "Criminal Procedure Code",
+    "section": "CrPC 125",
+    "title": "Maintenance of wives, children and parents",
+    "description": "Provides for maintenance to wives/children/parents unable to maintain themselves.",
+    "penalties": "Order enforceable by court; non-compliance may lead to warrant and sentence.",
+    "procedure": "File application before Magistrate with proof of neglect and income details.",
+    "keywords": ["maintenance", "alimony", "child support"],
+    "sources": ["https://www.indiacode.nic.in/"]
+  },
+  {
+    "act": "Criminal Procedure Code",
+    "section": "CrPC 164",
+    "title": "Recording of confessions and statements",
+    "description": "Victim statements can be recorded before Magistrate.",
+    "penalties": "—",
+    "procedure": "Request 164 statement to preserve testimony early.",
+    "keywords": ["164 statement", "magistrate statement", "victim statement"],
+    "sources": ["https://www.indiacode.nic.in/"]
+  },
+  {
+    "act": "Criminal Procedure Code",
+    "section": "CrPC 164A",
+    "title": "Medical examination of the victim",
+    "description": "Medical exam of rape victim; consent and proper procedure required.",
+    "penalties": "—",
+    "procedure": "Seek immediate medical exam; obtain MLC and preserve evidence.",
+    "keywords": ["medical exam", "mlc", "rape medical"],
+    "sources": ["https://www.indiacode.nic.in/"]
+  },
+  {
+    "act": "Criminal Procedure Code",
+    "section": "CrPC 357A",
+    "title": "Victim compensation scheme",
+    "description": "Compensation for victims of crime via state schemes.",
+    "penalties": "—",
+    "procedure": "Apply through Legal Services Authority with FIR and medical/legal records.",
+    "keywords": ["victim compensation", "compensation scheme", "nalsa dlsa"],
+    "sources": ["https://nalsa.gov.in/"]
+  },
+  {
+    "act": "Hindu Succession (Amendment) Act 2005",
+    "section": "HSA 6",
+    "title": "Daughters as coparceners with equal rights",
+    "description": "Daughters have equal coparcenary rights in ancestral property.",
+    "penalties": "—",
+    "procedure": "Assert share through partition suit/mutation; cite HSA 6.",
+    "keywords": ["property rights", "daughter inheritance", "coparcener"],
+    "sources": ["https://www.indiacode.nic.in/"]
+  },
+  {
+    "act": "Maternity Benefit Act 1961",
+    "section": "MBA (key provisions)",
+    "title": "Maternity benefit and protections",
+    "description": "Paid maternity leave, nursing breaks, prohibition of dismissal during maternity.",
+    "penalties": "Penalties for employer contraventions under the Act.",
+    "procedure": "Apply to employer/Inspector; keep medical certificates and employment records.",
+    "keywords": ["maternity leave", "nursing break", "pregnancy discrimination"],
+    "sources": ["https://www.indiacode.nic.in/"]
+  }
+] 

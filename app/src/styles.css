@@ -1,0 +1,19 @@
+/* Global resets */
+* { box-sizing: border-box; }
+html, body, #root { height: 100%; }
+body { margin: 0; font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, Helvetica, sans-serif; color: #111; background: #fff; }
+
+/* Links */
+a { color: #0f62fe; text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+/* Simple container */
+.app { max-width: 1200px; margin: 0 auto; }
+
+/* Hero */
+.hero { background: linear-gradient(90deg, #111 0%, #222 100%); color: #fff; border-radius: 12px; margin: 16px; }
+.hero h1 { margin: 0; font-weight: 700; }
+.hero p { color: #e5e5e5; }
+
+/* Utilities */
+.container { padding: 16px; }
